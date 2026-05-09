@@ -1,0 +1,15 @@
+{
+  "appId": "com.yourapp.mobile",
+  "appName": "Your App",
+  "webDir": "dist",
+  "server": {
+    "url": "https://your-app.vercel.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "ios": {
+    "contentInset": "always"
+  }
+}
